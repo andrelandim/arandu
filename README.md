@@ -1,31 +1,31 @@
-ARANDU
+# ARANDU
 
-Cybersecurity Operational Intelligence Platform
+**Cybersecurity Operational Intelligence Platform**
 
-ARANDU is a community-oriented cybersecurity platform designed to support network visibility, continuous exposure monitoring and operational intelligence.
+ARANDU is a community-oriented platform for network visibility, exposure monitoring and cybersecurity operational intelligence.
 
-Components
+## Components
 
-Component| Description
-ARANDU Manager| Installation, configuration and component management.
-ARANDU Recon| Network discovery, scanning and technical evidence collection.
-ARANDU IntelOps| Intelligence processing, analytical queries, exposure analysis and visualization.
+- **Manager (`aranductl`):** installation, configuration and component management.
+- **Recon:** network discovery, scanning and technical evidence collection.
+- **IntelOps:** analytical queries, exposure analysis and visualization.
 
-Downloads
+## Downloads
 
-- "ARANDU Manager" (./aranductl.zip)
-- "ARANDU Recon" (./arandu-recon.zip)
-- "ARANDU IntelOps" (./arandu-intelops.zip)
-- "SHA256 Checksums" (./SHA256SUMS)
+The latest distribution packages are available under the repository's **Releases** section. Follow the installation instructions included in each package.
 
-Project Status
+## License
 
-ARANDU is currently under active development.
+ARANDU's original software is licensed under the [GNU Affero General Public License v3.0 only](LICENSE) (`AGPL-3.0-only`). Personal, academic and commercial use are permitted under its terms. Third-party components retain their respective licenses.
 
-This repository provides distribution packages containing the latest publicly available builds.
+Alternative commercial licensing may be available by agreement with the relevant rights holders. Contact the project maintainer through GitHub for inquiries.
 
-Disclaimer
+## Responsible use
 
-ARANDU is intended for authorized cybersecurity activities, research and network security operations.
+ARANDU is intended for authorized cybersecurity activities. See [DISCLAIMER.md](DISCLAIMER.md).
 
-Users are responsible for ensuring that all activities comply with applicable laws and authorization requirements.
+## Credits
+
+Created by André Ricardo Landim. See [NOTICE](NOTICE) and [AUTHORS](AUTHORS).
+
+See [TRADEMARKS.md](TRADEMARKS.md) for the project identity policy.
